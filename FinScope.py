@@ -521,7 +521,7 @@ footer{border-top:1px solid var(--bd);padding:18px 0;text-align:center;color:var
   <div>
     <strong>🔑 DART API 키를 입력하세요</strong>
     <div style="font-size:12px;margin-top:3px;">
-      <a href="https://opendart.fss.or.kr" target="_blank">opendart.fss.or.kr</a> → 회원가입 → 인증키 신청 (무료, 1분)
+      <a href="https://opendart.fss.or.kr/uat/uia/egovLoginUsr.do" target="_blank">Dart API 발급(약 3분 소요)</a>
     </div>
     <div class="arow">
       <input class="akf" id="akf" type="password" placeholder="API 키 붙여넣기...">
